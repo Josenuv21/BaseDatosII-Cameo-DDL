@@ -1,3 +1,4 @@
+
 CREATE TABLE dim_tiempo (
     sk_tiempo SERIAL PRIMARY KEY,
     fecha DATE UNIQUE NOT NULL,
